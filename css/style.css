@@ -17,8 +17,8 @@
     font-weight: 400;
 }
 body{
-    /* font-family: Jost, sans-serif; */
-    font-family: 'Poppins';
+    font-family: Jost, sans-serif;
+    /* font-family: 'Poppins'; */
     perspective: 600px;
 }
 section {
@@ -44,15 +44,7 @@ section {
     margin-right: 20px;
 
 }
-/* .list-2{
-    margin-right: 40px;
-}
-.list-3{
-    margin-right: 40px;
-}
-.list-3 a{
-    margin-right: 10px;
-} */
+
 
 .list li a{
     text-decoration: none;
@@ -107,9 +99,7 @@ section {
     height: 80px;
     display: flex;
     justify-content: space-between;
-    /* background: -moz-linear-gradient( top,#8B2E2E ,#8B2E2E,rgba(0, 0, 0, 0.779)); */
-    background:-moz-linear-gradient(bottom left,#6c2222,#3f3f3f);
-    /* padding-top: 5px; */
+    background:-moz-linear-gradient(bottom left,#6c2222,#6c2222,#3f3f3f);
     border-bottom:1px solid black ;
     align-items: center;
     color: #fff;
@@ -130,7 +120,6 @@ section {
 .main-menu a {
     color: #000;
     text-decoration: none;
-    /* padding: 10px 15px; */
     margin-top: -10px;
     display: inline-block;
     font-weight: 500;
@@ -281,7 +270,7 @@ section {
 .image-hero{
     width: 100%;
     height: 100vh;
-    background-image: url(/image/Bold\ &\ Beautiful_\ Cherry\ Red\ Accent\ Ideas\ for\ a\ Modern\ Living\ Room.jpeg);
+    background-image: url(/image/image1.jpeg);
     background-position: center center ;
     background-size: 100% auto;
     background-repeat: no-repeat;
@@ -399,11 +388,11 @@ section {
 
 
 .parent-product{
-    width: 48%; /* بدل 40% عشان يبقى صفين مظبوطين */
+    width: 48%; 
     border-radius: 5px;
     height: 300px;
     position: relative;
-    overflow: hidden; /* مهم جدًا */
+    overflow: hidden; 
 }
 .pre{
     margin-top: 40px;
@@ -442,7 +431,6 @@ section {
 }
 .title-product{
     color: #fff;
-    /* padding-top: 10px; */
 }
 
 
@@ -603,7 +591,6 @@ section {
     
 }
 .prodect-trend:hover .info-product-2{
-    /* color: #6c2222; */
     background-color: #00000037;
 }
 .cust-review{
@@ -676,7 +663,7 @@ section {
     font-size: 40px;
     color: #979494;
     width: 30px;
-    margin-left: 890px;
+    margin-left: 800px;
     
 }
 .may-like{
@@ -714,14 +701,12 @@ section {
     transition: 1s ease;
 }
 
-/* الصورة التانية */
 .overlay-img {
     width: 100%;
     height: 100%;
     display: block;
 }
 
-/* الأيقونات */
 .icon-likes{
     display: flex;
     position: absolute;
@@ -755,9 +740,8 @@ section {
     color: #6c2222;
 }
 
-/* الهوفر */
 .img-like:hover .img-overlay {
-    top: 0;  /* تنزل تغطي الصورة */
+    top: 0;  
 }
 .info-like{
     padding: 18px 10px;
@@ -803,7 +787,7 @@ section {
 .title-latest-news h2{
     text-align: center;
     padding: 60px;
-    text-align: 44;
+    font-size: 37px;
     text-transform: capitalize;
     color: #6c2222;
     word-spacing: 10px;
@@ -916,7 +900,7 @@ section {
     color: #222;
 }
 
-/* الهوفر */
+
 .icon:hover .hover {
     top: 0;
 }
@@ -925,7 +909,7 @@ section {
     top: -100%;
 }
 
-/* النص */
+
 .feature-box h3 {
     margin: 15px 0 10px;
     font-size: 18px;
